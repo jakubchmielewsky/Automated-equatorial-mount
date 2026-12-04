@@ -1,0 +1,11 @@
+{
+    "$schema": "./node_modules/knip/schema.json",
+    "ignore": ["apps/web/src/lib/api/generated/**"],
+    "ignoreDependencies": ["vitest-browser-svelte", "@lucide/svelte"],
+    "rules": {
+        "files": "warn",
+        "dependencies": "warn",
+        "exports": "warn",
+        "types": "warn"
+    }
+}

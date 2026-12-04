@@ -1,0 +1,42 @@
+{
+    "name": "paralax-mount",
+    "version": "0.0.1",
+    "private": true,
+    "description": "Equatorial telescope mount with tracking and GoTo: 3D-printed mechanics, Arduino Nano firmware, Fastify API and SvelteKit panel",
+    "license": "ISC",
+    "author": "Jakub Chmielewski",
+    "workspaces": [
+        "apps/*",
+        "packages/*"
+    ],
+    "type": "module",
+    "scripts": {
+        "dev": "concurrently --kill-others-on-fail --names api,web --prefix-colors blue,green \"npm run dev -w apps/api\" \"npm run dev -w apps/web\"",
+        "dev:api": "npm run dev -w apps/api",
+        "dev:web": "npm run dev -w apps/web",
+        "api:generate": "npm run openapi -w apps/api && npm run api:generate -w apps/web",
+        "build": "npm run build --workspaces --if-present",
+        "typecheck": "npm run typecheck --workspaces --if-present",
+        "lint": "oxlint",
+        "lint:fix": "oxlint --fix",
+        "format": "oxfmt",
+        "format:check": "oxfmt --check",
+        "docs:check": "node scripts/check-docs.ts",
+        "knip": "knip",
+        "test": "vitest",
+        "test:unit": "vitest run --project \"*:unit\"",
+        "test:int": "vitest run --project \"*:int\"",
+        "test:cov": "vitest run --coverage"
+    },
+    "devDependencies": {
+        "@types/node": "^26.4.0",
+        "@vitest/coverage-v8": "^4.1.11",
+        "concurrently": "^10.0.6",
+        "knip": "^6.38.0",
+        "oxfmt": "^0.70.0",
+        "oxlint": "^1.85.0",
+        "oxlint-tsgolint": "~7.0.2003",
+        "typescript": "^7.0.2",
+        "vitest": "^4.1.11"
+    }
+}

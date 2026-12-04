@@ -1,0 +1,88 @@
+{
+    "js/ts.preferences.importModuleSpecifierEnding": "auto",
+    "js/ts.preferences.importModuleSpecifier": "non-relative",
+
+    "js/ts.tsdk.path": "node_modules/typescript/lib",
+    "js/ts.tsdk.promptToUseWorkspaceVersion": true,
+
+    "editor.defaultFormatter": "oxc.oxc-vscode",
+    "editor.formatOnSave": true,
+    "editor.formatOnSaveMode": "file",
+    "editor.codeActionsOnSave": {
+        "source.sortImports": "explicit",
+        "source.fixAll.oxc": "explicit"
+    },
+
+    "[typescript]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[javascript]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[json]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[jsonc]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[yaml]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[markdown]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[svelte]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[css]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[tailwindcss]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[html]": { "editor.defaultFormatter": "oxc.oxc-vscode" },
+    "[cpp]": { "editor.defaultFormatter": "ms-vscode.cpptools" },
+
+    "files.associations": { "*.css": "tailwindcss" },
+    "tailwindCSS.experimental.configFile": "apps/web/src/app.css",
+    "tailwindCSS.classFunctions": ["cn", "clsx", "cva", "tv", "tw"],
+    "svelte.enable-ts-plugin": true,
+
+    "workbench.tree.indent": 20,
+    "workbench.tree.renderIndentGuides": "always",
+    "workbench.tree.enableStickyScroll": true,
+    "workbench.tree.stickyScrollMaxItemCount": 5,
+    "workbench.colorCustomizations": {
+        "tree.indentGuidesStroke": "#5a8dee",
+        "tree.inactiveIndentGuidesStroke": "#5a8dee55"
+    },
+    "explorer.compactFolders": false,
+    "explorer.autoReveal": true,
+    "breadcrumbs.enabled": true,
+
+    "workbench.editor.customLabels.patterns": {
+        "**/routes/**/+page.svelte": "${dirname} · page",
+        "**/routes/**/+page.ts": "${dirname} · page.ts",
+        "**/routes/**/+page.server.ts": "${dirname} · page.server",
+        "**/routes/**/+layout.svelte": "${dirname} · layout",
+        "**/routes/**/+layout.ts": "${dirname} · layout.ts",
+        "**/routes/**/+layout.server.ts": "${dirname} · layout.server",
+        "**/routes/**/+server.ts": "${dirname} · server",
+        "**/routes/**/+error.svelte": "${dirname} · error",
+        "**/index.ts": "${dirname}/index.ts"
+    },
+
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.expand": false,
+    "explorer.fileNesting.patterns": {
+        "*.ts": "${capture}.test.ts, ${capture}.*.test.ts",
+        "*.svelte": "${capture}.svelte.test.ts",
+        "+page.svelte": "+page.ts, +page.server.ts",
+        "+layout.svelte": "+layout.ts, +layout.server.ts",
+        "package.json": "package-lock.json",
+        "tsconfig.json": "tsconfig.*.json"
+    },
+
+    "files.eol": "\n",
+    "search.exclude": {
+        "**/dist": true,
+        "**/build": true,
+        "**/.svelte-kit": true,
+        "/node_modules": true,
+        "firmware/.pio": true
+    },
+    "json.schemaDownload.trustedDomains": {
+        "https://schemastore.azurewebsites.net/": true,
+        "https://raw.githubusercontent.com/": true,
+        "https://www.schemastore.org/": true,
+        "https://json.schemastore.org/": true,
+        "https://json-schema.org/": true,
+        "https://shadcn-svelte.com/": true
+    },
+    "files.readonlyInclude": {
+        "apps/api/openapi.json": true,
+        "apps/web/src/lib/api/generated/**": true
+    }
+}

@@ -1,0 +1,153 @@
+{
+    "$schema": "./node_modules/oxlint/configuration_schema.json",
+    "options": {
+        "typeAware": true,
+        "reportUnusedDisableDirectives": "error"
+    },
+    "ignorePatterns": [
+        "firmware/**",
+        "hardware/**",
+        "apps/web/src/lib/api/generated/**",
+        "apps/web/src/lib/components/ui/**"
+    ],
+    "plugins": ["eslint", "typescript", "unicorn", "oxc", "import", "promise", "node", "vitest"],
+    "categories": {
+        "correctness": "error",
+        "suspicious": "error",
+        "pedantic": "error",
+        "perf": "error"
+    },
+    "rules": {
+        "no-unused-vars": ["error", { "ignoreRestSiblings": true }],
+        "no-console": ["error", { "allow": ["error", "warn"] }],
+        "import/no-unassigned-import": ["error", { "allow": ["**/*.css"] }],
+        "typescript/array-type": "error",
+        "typescript/no-non-null-assertion": "error",
+        "typescript/consistent-type-imports": ["error", { "disallowTypeAnnotations": false }],
+        "typescript/no-floating-promises": "error",
+        "typescript/no-misused-promises": "error",
+
+        "typescript/no-unnecessary-condition": [
+            "error",
+            { "allowConstantLoopConditions": "only-allowed-literals" }
+        ],
+        "typescript/strict-boolean-expressions": [
+            "error",
+            { "allowNullableString": true, "allowNullableBoolean": true }
+        ],
+        "typescript/prefer-optional-chain": "error",
+        "typescript/no-explicit-any": "error",
+        "typescript/no-import-type-side-effects": "error",
+        "typescript/consistent-type-exports": "error",
+        "typescript/consistent-indexed-object-style": "error",
+        "typescript/non-nullable-type-assertion-style": "error",
+        "typescript/no-unsafe-function-type": "error",
+        "typescript/no-empty-object-type": "error",
+        "typescript/no-dynamic-delete": "error",
+        "typescript/use-unknown-in-catch-callback-variable": "error",
+        "typescript/prefer-readonly": "error",
+        "typescript/prefer-find": "error",
+        "typescript/prefer-string-starts-ends-with": "error",
+        "typescript/dot-notation": "error",
+        "import/no-cycle": "error",
+        "import/no-duplicates": "error",
+        "node/no-process-env": "error",
+        "unicorn/prefer-node-protocol": "error",
+        "unicorn/no-useless-undefined": ["error", { "checkArguments": false }],
+        "unicorn/throw-new-error": "error",
+        "unicorn/prefer-type-error": "error",
+        "eqeqeq": "error",
+        "no-param-reassign": "error",
+        "no-shadow": "error",
+        "no-nested-ternary": "error",
+        "no-else-return": "error",
+        "no-implicit-coercion": "error",
+        "no-var": "error",
+        "prefer-const": "error",
+        "prefer-template": "error",
+        "object-shorthand": "error",
+
+        "typescript/prefer-readonly-parameter-types": "off",
+        "typescript/no-unsafe-type-assertion": "off",
+        "typescript/require-await": "off",
+        "require-await": "off",
+        "typescript/consistent-return": "off",
+        "typescript/no-confusing-void-expression": "off",
+        "max-lines-per-function": "off",
+        "no-await-in-loop": "off",
+        "no-underscore-dangle": "off",
+        "no-warning-comments": "off",
+        "no-inline-comments": "off",
+        "import/max-dependencies": "off",
+        "unicorn/no-array-callback-reference": "off",
+        "vitest/no-conditional-in-test": "off"
+    },
+
+    "overrides": [
+        {
+            "files": [
+                "apps/api/src/core/envs.ts",
+                "apps/api/src/core/envs.test.ts",
+                "**/vitest.config*.ts",
+                "apps/api/test/**"
+            ],
+            "rules": {
+                "node/no-process-env": "off"
+            }
+        },
+        {
+            "files": ["apps/api/src/modules/**/*.routes.ts"],
+            "rules": {
+                "max-lines": "off"
+            }
+        },
+        {
+            "files": ["apps/api/src/modules/**/*.types.ts"],
+            "rules": {
+                "no-restricted-imports": [
+                    "error",
+                    {
+                        "patterns": [
+                            {
+                                "group": ["./**"],
+                                "message": "Domain types are a leaf: they must not import from their module."
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "files": ["apps/api/src/core/**"],
+            "rules": {
+                "no-restricted-imports": [
+                    "error",
+                    {
+                        "patterns": [
+                            {
+                                "group": ["**/modules/**"],
+                                "message": "core/ must not know the domain. Move the code to a module or pass data in."
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        {
+            "files": ["apps/api/src/shared/**"],
+            "rules": {
+                "no-restricted-imports": [
+                    "error",
+                    {
+                        "patterns": [
+                            {
+                                "group": ["**/modules/**", "**/core/**"],
+                                "message": "shared/ is the leaf layer: stateless helpers only."
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+    ]
+}

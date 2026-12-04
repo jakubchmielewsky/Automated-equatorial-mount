@@ -1,0 +1,10 @@
+{
+    "extends": "@paralax/tsconfig/base.json",
+    "compilerOptions": {
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "allowImportingTsExtensions": true,
+        "resolveJsonModule": true
+    },
+    "include": ["src", "test", "vitest.config.*.ts"]
+}

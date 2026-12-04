@@ -1,0 +1,44 @@
+{
+    "openapi": "3.1.0",
+    "info": {
+        "title": "Paralax API",
+        "version": "0.0.1",
+        "description": "Paralax controls an equatorial telescope mount.\n\n## Errors\n\nEvery non-2xx response is an `ErrorResponse`: a stable `code` to branch on, a human-readable `message`, optional `details` and the `requestId` to quote when reporting a problem. Invalid input is `422 VALIDATION_FAILED` with `details.issues[]` of `{ path, code, message }`."
+    },
+    "components": {
+        "schemas": {
+            "ErrorResponse": {
+                "type": "object",
+                "required": [
+                    "code",
+                    "message",
+                    "requestId"
+                ],
+                "properties": {
+                    "code": {
+                        "type": "string",
+                        "description": "Stable error code to branch on",
+                        "examples": [
+                            "VALIDATION_FAILED"
+                        ]
+                    },
+                    "message": {
+                        "type": "string",
+                        "description": "Human-readable explanation; not stable"
+                    },
+                    "details": {
+                        "type": "object",
+                        "additionalProperties": {}
+                    },
+                    "requestId": {
+                        "type": "string",
+                        "description": "Quote it when reporting a problem"
+                    }
+                },
+                "description": "Envelope of every non-2xx response"
+            }
+        }
+    },
+    "paths": {},
+    "tags": []
+}

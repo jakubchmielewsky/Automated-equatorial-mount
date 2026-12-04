@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pl">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script>
+            (() => {
+                let mode = "system";
+                try {
+                    mode = localStorage.getItem("mode-watcher-mode") ?? mode;
+                } catch {}
+                const dark =
+                    mode === "dark" ||
+                    (mode === "system" && !matchMedia("(prefers-color-scheme: light)").matches);
+                document.documentElement.classList.toggle("dark", dark);
+                document.documentElement.style.colorScheme = dark ? "dark" : "light";
+            })();
+        </script>
+        %sveltekit.head%
+    </head>
+    <body data-sveltekit-preload-data="hover">
+        <div style="display: contents">%sveltekit.body%</div>
+    </body>
+</html>

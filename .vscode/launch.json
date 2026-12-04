@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Web: Chrome",
+            "type": "chrome",
+            "request": "launch",
+            "url": "http://localhost:5173",
+            "webRoot": "${workspaceFolder}/apps/web",
+            // Chrome from Flatpak: the sandbox can write only to its own data dir
+            "runtimeExecutable": "/var/lib/flatpak/exports/bin/com.google.Chrome",
+            "userDataDir": "${userHome}/.var/app/com.google.Chrome/vscode-debug-profile",
+            "port": 9222
+        },
+        {
+            "name": "Web: attach to Chrome",
+            "type": "chrome",
+            "request": "attach",
+            "port": 9222,
+            "url": "http://localhost:5173/*",
+            "webRoot": "${workspaceFolder}/apps/web"
+        }
+    ]
+}

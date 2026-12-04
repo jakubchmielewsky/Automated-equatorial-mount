@@ -1,0 +1,9 @@
+{
+    "extends": "$app/tsconfig",
+    "compilerOptions": {
+        "strict": true,
+        // mirrors package.json "imports" so the editor completes the bare "#" prefix
+        "paths": { "#lib/*": ["./src/lib/*"] }
+    },
+    "include": ["src", "scripts", "*.ts"]
+}

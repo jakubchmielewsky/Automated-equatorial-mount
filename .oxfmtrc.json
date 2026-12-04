@@ -1,0 +1,36 @@
+{
+    "$schema": "./node_modules/oxfmt/configuration_schema.json",
+    "useTabs": false,
+    "tabWidth": 4,
+    "printWidth": 100,
+    "singleQuote": false,
+    "jsxSingleQuote": false,
+    "quoteProps": "as-needed",
+    "trailingComma": "es5",
+    "semi": true,
+    "arrowParens": "always",
+    "bracketSameLine": false,
+    "bracketSpacing": true,
+    "sortImports": {
+        "newlinesBetween": false
+    },
+    "ignorePatterns": [
+        "firmware/**",
+        "hardware/**",
+        "apps/web/src/lib/components/ui/**",
+        "apps/api/openapi.json"
+    ],
+    "svelte": true,
+    "sortTailwindcss": {
+        "stylesheet": "./apps/web/src/app.css",
+        "functions": ["cn", "clsx", "cva", "tv", "tw"]
+    },
+    "overrides": [
+        {
+            "files": ["*.yml", "*.yaml", "*.md"],
+            "options": {
+                "tabWidth": 2
+            }
+        }
+    ]
+}
