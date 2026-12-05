@@ -17,7 +17,7 @@ export const DOCS_PATH = "/docs";
 export type OpenapiTag = { name: string; description: string };
 
 const DESCRIPTION = `
-Paralax controls an equatorial telescope mount.
+Automated Equatorial Mount controls an equatorial telescope mount.
 
 ## Errors
 
@@ -48,7 +48,7 @@ const openapiPlugin: FastifyPluginAsync<{ tags: OpenapiTag[] }> = async (app, { 
         openapi: {
             openapi: "3.1.0",
             info: {
-                title: "Paralax API",
+                title: "Automated Equatorial Mount API",
                 version: "0.0.1",
                 description: DESCRIPTION.trim(),
             },

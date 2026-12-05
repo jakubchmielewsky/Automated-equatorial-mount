@@ -1,4 +1,4 @@
-# Paralax — dokumentacja
+# Automated Equatorial Mount — dokumentacja
 
 Montaż paralaktyczny z trackingiem i GoTo. Kod: `apps/api`, `apps/web`, `firmware/`, `hardware/`.
 

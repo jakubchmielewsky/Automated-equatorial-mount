@@ -1,1 +1,1 @@
-<h1>Paralax</h1>
+<h1>Automated Equatorial Mount</h1>

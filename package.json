@@ -1,5 +1,5 @@
 {
-    "name": "paralax-mount",
+    "name": "automated-equatorial-mount",
     "version": "0.0.1",
     "private": true,
     "description": "Equatorial telescope mount with tracking and GoTo: 3D-printed mechanics, Arduino Nano firmware, Fastify API and SvelteKit panel",

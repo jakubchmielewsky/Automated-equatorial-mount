@@ -1,4 +1,4 @@
-# AGENTS.md — paralax-mount
+# AGENTS.md — automated-equatorial-mount
 
 Montaż paralaktyczny z trackingiem i GoTo (projekt inżynierski). Dokumentacja i plan: `docs/` (indeks
 `docs/README.md`, cele `docs/status.md`). Zasady per część: `apps/api/AGENTS.md`, `apps/web/AGENTS.md`.
@@ -24,7 +24,7 @@ Montaż paralaktyczny z trackingiem i GoTo (projekt inżynierski). Dokumentacja 
 | `apps/api`          | Fastify API                                                    |
 | `apps/web`          | SvelteKit SPA panel                                            |
 | `firmware`          | PlatformIO project for the Arduino Nano (not an npm workspace) |
-| `hardware`          | FreeCAD sources, STEP/STL exports, electronics                 |
+| `hardware`          | SolidCraft sources (`.sc`), STEP/STL exports, electronics      |
 | `packages/tsconfig` | shared TypeScript config                                       |
 | `scripts`           | repository scripts                                             |
 

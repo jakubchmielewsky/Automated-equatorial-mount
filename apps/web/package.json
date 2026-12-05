@@ -1,5 +1,5 @@
 {
-    "name": "@paralax/web",
+    "name": "@automated-equatorial-mount/web",
     "version": "0.0.1",
     "private": true,
     "type": "module",

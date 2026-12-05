@@ -1,5 +1,5 @@
 {
-    "extends": "@paralax/tsconfig/base.json",
+    "extends": "@automated-equatorial-mount/tsconfig/base.json",
     "compilerOptions": {
         "module": "NodeNext",
         "moduleResolution": "NodeNext",

@@ -1,9 +1,9 @@
 {
     "openapi": "3.1.0",
     "info": {
-        "title": "Paralax API",
+        "title": "Automated Equatorial Mount API",
         "version": "0.0.1",
-        "description": "Paralax controls an equatorial telescope mount.\n\n## Errors\n\nEvery non-2xx response is an `ErrorResponse`: a stable `code` to branch on, a human-readable `message`, optional `details` and the `requestId` to quote when reporting a problem. Invalid input is `422 VALIDATION_FAILED` with `details.issues[]` of `{ path, code, message }`."
+        "description": "Automated Equatorial Mount controls an equatorial telescope mount.\n\n## Errors\n\nEvery non-2xx response is an `ErrorResponse`: a stable `code` to branch on, a human-readable `message`, optional `details` and the `requestId` to quote when reporting a problem. Invalid input is `422 VALIDATION_FAILED` with `details.issues[]` of `{ path, code, message }`."
     },
     "components": {
         "schemas": {

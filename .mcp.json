@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "solidcraft": {
+            "command": "solidcraft-cli",
+            "args": [
+                "mcp",
+                "--allow-path",
+                "hardware/cad",
+                "--allow-path",
+                "hardware/export",
+                "--require-allow-path"
+            ]
+        }
+    }
+}
