@@ -1,0 +1,10 @@
+{
+  "host": "fedora",
+  "user": "jakubchmielewski",
+  "app": "0.55.0",
+  "pid": 2488121,
+  "opened": 1796504551,
+  "refreshed": 1796504709,
+  "process_started": 1796484792,
+  "process_exe": "solidcraft"
+}
