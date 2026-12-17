@@ -1,5 +1,6 @@
 #include <Arduino.h>
 
+#include "axis.h"
 #include "commands.h"
 
 constexpr uint8_t LED_PIN = LED_BUILTIN;
@@ -14,6 +15,7 @@ void setup(){
   pinMode(LED_PIN, OUTPUT);
 
   Serial.begin(BAUD_RATE);
+  axisBegin();
   Serial.println(F("Started working"));
 }
 
